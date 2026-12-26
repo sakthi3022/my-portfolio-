@@ -29,3 +29,19 @@ a { color: inherit; text-decoration: none; }
 footer { margin-top: 90px; padding: 28px 6vw; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 15px; color: #78839f; font-size: .75rem; }
 @media (max-width: 850px) { .nav { gap: 15px; }.nav a { font-size: .75rem; }.skill-grid { grid-template-columns: repeat(2, 1fr); }.hero { grid-template-columns: 1fr  .75fr; }.hero-visual { transform: scale(.8); } }
 @media (max-width: 650px) { .site-header { padding: 15px 6%; }.menu-toggle { display: block; }.nav { display: none; position: absolute; top: 65px; left: 0; right: 0; padding: 18px 6%; background: #0b0e1c; border-bottom: 1px solid var(--line); flex-direction: column; gap: 15px; }.nav.open { display: flex; }.nav a { font-size: .9rem; }.hero { display: block; min-height: auto; padding-top: 85px; padding-bottom: 90px; }.hero-visual { height: 300px; margin-top: 30px; transform: scale(.85); }.scroll-cue { bottom: 25px; }.content-section { padding-top: 55px; }.about-panel { grid-template-columns: 1fr; padding: 25px; }.about-mark { width: 95px; height: 95px; font-size: 1.8rem; }.skill-grid, .project-grid { grid-template-columns: 1fr; }.resume-panel, .contact-panel { grid-template-columns: 1fr; padding: 25px; }.resume-panel .button { width: fit-content; } footer { flex-direction: column; text-align: center; } }
+.profile-container {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    padding: 5px;
+    background: linear-gradient(135deg, #55f4ff, #a78bfa);
+    box-shadow: 0 0 25px #55f4ff66;
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #070914;
+}
